@@ -1,0 +1,4 @@
+create env file and set the user and password based on the .env.example
+run these commands
+mkdir postgres_data
+sudo docker compose up -d --build

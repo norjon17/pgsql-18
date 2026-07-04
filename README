@@ -2,3 +2,4 @@ create env file and set the user and password based on the .env.example
 run these commands
 mkdir postgres_data
 sudo docker compose up -d --build
+on DBeaver make sure to put "postgres" on database and check the "Show all database"
